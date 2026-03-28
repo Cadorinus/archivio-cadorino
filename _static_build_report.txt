@@ -1,0 +1,878 @@
+Copied files: 2709
+
+Skipped:
+
+.htaccess	hidden/skip name
+.htpasswd	hidden/skip name
+archiviodigitalecadorino.org_sitemap.xml	extension not allowed: .xml
+ardica.org_sitemap.xml	extension not allowed: .xml
+asc0001/Bruno/VIGO_di_CADORE-ATTI_DI_MORTE_1911-1918.zip	extension not allowed: .zip
+asc0001/css_adam/default.css~	backup (~)
+asc0001/css_adam/stile_Arrigo.css~	backup (~)
+asc0001/css_adam/stile_celti.css~	backup (~)
+asc0001/css_adam/stile_gera.css~	backup (~)
+asc0001/css_adam/stile_rusecco.css~	backup (~)
+asc0001/css_adam/stile_soldan.css~	backup (~)
+asc0001/css_adam/stile_vettori.css~	backup (~)
+asc0001/css_adam/stile_zand.css~	backup (~)
+asc0001/css_adam/Zandonella d.Aquila.doc	extension not allowed: .doc
+asc0001/css_castello/default.css~	backup (~)
+asc0001/css_castello/stile_bot.css~	backup (~)
+asc0001/css_castello/stile_castello.css~	backup (~)
+asc0001/css_col/default.css~	backup (~)
+asc0001/css_collodo/default.css~	backup (~)
+asc0001/css_collodo/stile_bot.css~	backup (~)
+asc0001/css_collodo/stile_collodo.css~	backup (~)
+asc0001/css_collodo/stile_pampa.css~	backup (~)
+asc0001/css_cron/default.css~	backup (~)
+asc0001/css_cron/stile_berenger.css~	backup (~)
+asc0001/css_cron/stile_bot.css~	backup (~)
+asc0001/css_dlt/css_dlt.css~	backup (~)
+asc0001/css_dlt/css_lor_inc.css~	backup (~)
+asc0001/css_dlt/css_vnz.css~	backup (~)
+asc0001/css_dlt/default.css~	backup (~)
+asc0001/css_dlt/stile_bot.css~	backup (~)
+asc0001/css_dlt/stile_pampa.css~	backup (~)
+asc0001/css_dv/default.css~	backup (~)
+asc0001/css_dv/main.css~	backup (~)
+asc0001/css_fabris/default.css~	backup (~)
+asc0001/css_fabris/stile_Arrigo.css~	backup (~)
+asc0001/css_fabris/stile_celti.css~	backup (~)
+asc0001/css_fabris/stile_rusecco.css~	backup (~)
+asc0001/css_fabris/stile_soldan.css~	backup (~)
+asc0001/css_fabris/stile_zand.css~	backup (~)
+asc0001/css_fabris/Zandonella d.Aquila.doc	extension not allowed: .doc
+asc0001/css_frsc/default.css~	backup (~)
+asc0001/css_frsc/stile_pampa.css~	backup (~)
+asc0001/css_gera/default.css~	backup (~)
+asc0001/css_gera/stile_Arrigo.css~	backup (~)
+asc0001/css_gera/stile_celti.css~	backup (~)
+asc0001/css_gera/stile_rusecco.css~	backup (~)
+asc0001/css_gera/stile_soldan.css~	backup (~)
+asc0001/css_gera/stile_vettori.css~	backup (~)
+asc0001/css_gera/stile_zand.css~	backup (~)
+asc0001/css_gera/Zandonella d.Aquila.doc	extension not allowed: .doc
+asc0001/css_Jacobi/css_dlt.css~	backup (~)
+asc0001/css_Jacobi/css_lor_inc.css~	backup (~)
+asc0001/css_Jacobi/css_vnz.css~	backup (~)
+asc0001/css_Jacobi/default.css~	backup (~)
+asc0001/css_Jacobi/stile_bot.css~	backup (~)
+asc0001/css_Jacobi/stile_pampa.css~	backup (~)
+asc0001/css_links/stile.css~	backup (~)
+asc0001/css_links/stile_links.css~	backup (~)
+asc0001/css_links/stile_pampa.css~	backup (~)
+asc0001/css_ltd/default.css~	backup (~)
+asc0001/css_ltd/main.css~	backup (~)
+asc0001/css_mnd/default.css~	backup (~)
+asc0001/css_mnd/stile_bot.css~	backup (~)
+asc0001/css_mnd/stile_collodo.css~	backup (~)
+asc0001/css_mnd/stile_pampa.css~	backup (~)
+asc0001/css_orsola/default.css~	backup (~)
+asc0001/css_orsola/stile_berenger.css~	backup (~)
+asc0001/css_orsola/stile_bot.css~	backup (~)
+asc0001/css_orsola/stile_castello.css~	backup (~)
+asc0001/css_orsola/stile_orsola.css~	backup (~)
+asc0001/css_orsola/stile_tomb.css~	backup (~)
+asc0001/css_palat/css_dlt.css~	backup (~)
+asc0001/css_palat/css_lor_inc.css~	backup (~)
+asc0001/css_palat/css_vnz.css~	backup (~)
+asc0001/css_palat/default.css~	backup (~)
+asc0001/css_palat/stile_bot.css~	backup (~)
+asc0001/css_palat/stile_pampa.css~	backup (~)
+asc0001/css_pampa-old/stile.css~	backup (~)
+asc0001/css_peliz/default.css~	backup (~)
+asc0001/css_peliz/stile_Arrigo.css~	backup (~)
+asc0001/css_peliz/stile_celti.css~	backup (~)
+asc0001/css_peliz/stile_gera.css~	backup (~)
+asc0001/css_peliz/stile_rusecco.css~	backup (~)
+asc0001/css_peliz/stile_soldan.css~	backup (~)
+asc0001/css_peliz/stile_vettori.css~	backup (~)
+asc0001/css_peliz/stile_zand.css~	backup (~)
+asc0001/css_peliz/Zandonella d.Aquila.doc	extension not allowed: .doc
+asc0001/css_soldan/default.css~	backup (~)
+asc0001/css_soldan/stile_Arrigo.css~	backup (~)
+asc0001/css_soldan/stile_celti.css~	backup (~)
+asc0001/css_soldan/stile_rusecco.css~	backup (~)
+asc0001/css_soldan/stile_soldan.css~	backup (~)
+asc0001/css_vettori/default.css~	backup (~)
+asc0001/css_vettori/stile_Arrigo.css~	backup (~)
+asc0001/css_vettori/stile_celti.css~	backup (~)
+asc0001/css_vettori/stile_rusecco.css~	backup (~)
+asc0001/css_vettori/stile_soldan.css~	backup (~)
+asc0001/css_vettori/stile_zand.css~	backup (~)
+asc0001/css_vettori/Zandonella d.Aquila.doc	extension not allowed: .doc
+asc0001/css_vnz/css_lor_inc.css~	backup (~)
+asc0001/css_vnz/css_vnz.css~	backup (~)
+asc0001/css_vnz/default.css~	backup (~)
+asc0001/css_vnz/stile_bot.css~	backup (~)
+asc0001/css_vnz/stile_pampa.css~	backup (~)
+asc0001/default.css~	backup (~)
+asc0001/old-css_fresc/default.css~	backup (~)
+asc0001/Pampanini.html-old	extension not allowed: .html-old
+asc0001/SdM/autoviewer.swf	extension not allowed: .swf
+asc0001/SdM/gallery.xml	extension not allowed: .xml
+asc0001/SdM/gallery.xml~	backup (~)
+asc0001/SdM/images/Thumbs.db	extension not allowed: .db
+asc0001/Silvana_Collodo_files/main.css~	backup (~)
+asc0002/css_fabbro/default.css~	backup (~)
+asc0002/css_fabbro/stile_bot.css~	backup (~)
+asc0002/css_rino/rino.xcf	extension not allowed: .xcf
+asc0003/css_fabbro/default.css~	backup (~)
+asc0003/css_fabbro/stile_bot.css~	backup (~)
+caccia/css_soslupo/css_dlt.css~	backup (~)
+caccia/css_soslupo/css_fabbiani.css~	backup (~)
+caccia/css_soslupo/css_furto.css~	backup (~)
+caccia/css_soslupo/css_lcoll.css~	backup (~)
+caccia/css_soslupo/css_lor_inc.css~	backup (~)
+caccia/css_soslupo/css_palat.css~	backup (~)
+caccia/css_soslupo/css_Pellegrini.css~	backup (~)
+caccia/css_soslupo/css_sold.css~	backup (~)
+caccia/css_soslupo/css_statuto.css~	backup (~)
+caccia/css_soslupo/css_vnz.css~	backup (~)
+caccia/css_soslupo/default.css~	backup (~)
+caccia/css_soslupo/stile_bot.css~	backup (~)
+caccia/css_soslupo/stile_pampa.css~	backup (~)
+Cadore0001/css_ Pachner/css_dlt.css~	backup (~)
+Cadore0001/css_ Pachner/css_lor_inc.css~	backup (~)
+Cadore0001/css_ Pachner/css_palat.css~	backup (~)
+Cadore0001/css_ Pachner/css_vnz.css~	backup (~)
+Cadore0001/css_ Pachner/default.css~	backup (~)
+Cadore0001/css_ Pachner/stile_bot.css~	backup (~)
+Cadore0001/css_ Pachner/stile_pampa.css~	backup (~)
+Cadore0001/css_anguane/css_statuto.css~	backup (~)
+Cadore0001/css_Baldovin/css_dlt.css~	backup (~)
+Cadore0001/css_Baldovin/css_fabbiani.css~	backup (~)
+Cadore0001/css_Baldovin/css_lcoll.css~	backup (~)
+Cadore0001/css_Baldovin/css_lor_inc.css~	backup (~)
+Cadore0001/css_Baldovin/css_palat.css~	backup (~)
+Cadore0001/css_Baldovin/css_Pellegrini.css~	backup (~)
+Cadore0001/css_Baldovin/css_sold.css~	backup (~)
+Cadore0001/css_Baldovin/css_statuto.css~	backup (~)
+Cadore0001/css_Baldovin/css_vnz.css~	backup (~)
+Cadore0001/css_Baldovin/default.css~	backup (~)
+Cadore0001/css_Baldovin/stile_bot.css~	backup (~)
+Cadore0001/css_Baldovin/stile_pampa.css~	backup (~)
+Cadore0001/css_bot/default.css~	backup (~)
+Cadore0001/css_claudia/css_dlt.css~	backup (~)
+Cadore0001/css_claudia/css_lor_inc.css~	backup (~)
+Cadore0001/css_claudia/css_palat.css~	backup (~)
+Cadore0001/css_claudia/css_vnz.css~	backup (~)
+Cadore0001/css_claudia/default.css~	backup (~)
+Cadore0001/css_claudia/stile_bot.css~	backup (~)
+Cadore0001/css_claudia/stile_pampa.css~	backup (~)
+Cadore0001/css_corte/default.css~	backup (~)
+Cadore0001/css_corte/stile_bot.css~	backup (~)
+Cadore0001/css_damos/default.css~	backup (~)
+Cadore0001/css_damos/stile_berenger.css~	backup (~)
+Cadore0001/css_damos/stile_bot.css~	backup (~)
+Cadore0001/css_damos/stile_castello.css~	backup (~)
+Cadore0001/css_damos/stile_damos.css~	backup (~)
+Cadore0001/css_damos/stile_orsola.css~	backup (~)
+Cadore0001/css_damos/stile_tomb.css~	backup (~)
+Cadore0001/css_devidal/css_dlt.css~	backup (~)
+Cadore0001/css_devidal/css_fabbiani.css~	backup (~)
+Cadore0001/css_devidal/css_lcoll.css~	backup (~)
+Cadore0001/css_devidal/css_lor_inc.css~	backup (~)
+Cadore0001/css_devidal/css_palat.css~	backup (~)
+Cadore0001/css_devidal/css_sold.css~	backup (~)
+Cadore0001/css_devidal/css_statuto.css~	backup (~)
+Cadore0001/css_devidal/css_vnz.css~	backup (~)
+Cadore0001/css_devidal/default.css~	backup (~)
+Cadore0001/css_devidal/stile_bot.css~	backup (~)
+Cadore0001/css_devidal/stile_pampa.css~	backup (~)
+Cadore0001/css_fabbiani/css_dlt.css~	backup (~)
+Cadore0001/css_fabbiani/css_lor_inc.css~	backup (~)
+Cadore0001/css_fabbiani/css_palat.css~	backup (~)
+Cadore0001/css_fabbiani/css_statuto.css~	backup (~)
+Cadore0001/css_fabbiani/css_vnz.css~	backup (~)
+Cadore0001/css_fabbiani/default.css~	backup (~)
+Cadore0001/css_fabbiani/stile_bot.css~	backup (~)
+Cadore0001/css_fabbiani/stile_pampa.css~	backup (~)
+Cadore0001/css_furto/css_dlt.css~	backup (~)
+Cadore0001/css_furto/css_fabbiani.css~	backup (~)
+Cadore0001/css_furto/css_lcoll.css~	backup (~)
+Cadore0001/css_furto/css_lor_inc.css~	backup (~)
+Cadore0001/css_furto/css_palat.css~	backup (~)
+Cadore0001/css_furto/css_Pellegrini.css~	backup (~)
+Cadore0001/css_furto/css_sold.css~	backup (~)
+Cadore0001/css_furto/css_statuto.css~	backup (~)
+Cadore0001/css_furto/css_vnz.css~	backup (~)
+Cadore0001/css_furto/default.css~	backup (~)
+Cadore0001/css_furto/stile_bot.css~	backup (~)
+Cadore0001/css_furto/stile_pampa.css~	backup (~)
+Cadore0001/css_gal/css_dlt.css~	backup (~)
+Cadore0001/css_gal/css_lor_inc.css~	backup (~)
+Cadore0001/css_gal/css_palat.css~	backup (~)
+Cadore0001/css_gal/css_vnz.css~	backup (~)
+Cadore0001/css_gal/default.css~	backup (~)
+Cadore0001/css_gal/stile_bot.css~	backup (~)
+Cadore0001/css_gal/stile_pampa.css~	backup (~)
+Cadore0001/css_lagole/css_anguane.css~	backup (~)
+Cadore0001/css_lagole/default.css~	backup (~)
+Cadore0001/css_lagole/stile_lagole.css~	backup (~)
+Cadore0001/css_lagole/stile_pampa.css~	backup (~)
+Cadore0001/css_lcoll/css_dlt.css~	backup (~)
+Cadore0001/css_lcoll/css_fabbiani.css~	backup (~)
+Cadore0001/css_lcoll/css_lcoll.css~	backup (~)
+Cadore0001/css_lcoll/css_lor_inc.css~	backup (~)
+Cadore0001/css_lcoll/css_palat.css~	backup (~)
+Cadore0001/css_lcoll/css_statuto.css~	backup (~)
+Cadore0001/css_lcoll/css_vnz.css~	backup (~)
+Cadore0001/css_lcoll/default.css~	backup (~)
+Cadore0001/css_lcoll/stile_bot.css~	backup (~)
+Cadore0001/css_lcoll/stile_pampa.css~	backup (~)
+Cadore0001/css_lor_inc/css_lor_inc.css~	backup (~)
+Cadore0001/css_lor_inc/default.css~	backup (~)
+Cadore0001/css_lor_inc/stile_bot.css~	backup (~)
+Cadore0001/css_lor_inc/stile_pampa.css~	backup (~)
+Cadore0001/css_molina/default.css~	backup (~)
+Cadore0001/css_molina/stile_berenger.css~	backup (~)
+Cadore0001/css_molina/stile_bot.css~	backup (~)
+Cadore0001/css_molina/stile_castello.css~	backup (~)
+Cadore0001/css_molina/stile_damos.css~	backup (~)
+Cadore0001/css_molina/stile_orsola.css~	backup (~)
+Cadore0001/css_molina/stile_tomb.css~	backup (~)
+Cadore0001/css_museo_cz/default.css~	backup (~)
+Cadore0001/css_museo_cz/stile_berenger.css~	backup (~)
+Cadore0001/css_museo_cz/stile_bot.css~	backup (~)
+Cadore0001/css_museo_cz/stile_castello.css~	backup (~)
+Cadore0001/css_museo_cz/stile_damos.css~	backup (~)
+Cadore0001/css_museo_cz/stile_molina.css~	backup (~)
+Cadore0001/css_museo_cz/stile_orsola.css~	backup (~)
+Cadore0001/css_museo_cz/stile_pilo.css~	backup (~)
+Cadore0001/css_museo_cz/stile_taia.css~	backup (~)
+Cadore0001/css_museo_cz/stile_tomb.css~	backup (~)
+Cadore0001/css_necropoli/default.css~	backup (~)
+Cadore0001/css_necropoli/stile_bot.css~	backup (~)
+Cadore0001/css_necropoli/stile_necropoli.css~	backup (~)
+Cadore0001/css_necropoli/stile_pampa.css~	backup (~)
+Cadore0001/css_necropoli/stile_segni.css~	backup (~)
+Cadore0001/css_Pellegrini/css_dlt.css~	backup (~)
+Cadore0001/css_Pellegrini/css_fabbiani.css~	backup (~)
+Cadore0001/css_Pellegrini/css_lcoll.css~	backup (~)
+Cadore0001/css_Pellegrini/css_lor_inc.css~	backup (~)
+Cadore0001/css_Pellegrini/css_palat.css~	backup (~)
+Cadore0001/css_Pellegrini/css_Pellegrini.css~	backup (~)
+Cadore0001/css_Pellegrini/css_sold.css~	backup (~)
+Cadore0001/css_Pellegrini/css_statuto.css~	backup (~)
+Cadore0001/css_Pellegrini/css_vnz.css~	backup (~)
+Cadore0001/css_Pellegrini/default.css~	backup (~)
+Cadore0001/css_Pellegrini/stile_bot.css~	backup (~)
+Cadore0001/css_Pellegrini/stile_pampa.css~	backup (~)
+Cadore0001/css_pilo/default.css~	backup (~)
+Cadore0001/css_pilo/stile_berenger.css~	backup (~)
+Cadore0001/css_pilo/stile_bot.css~	backup (~)
+Cadore0001/css_pilo/stile_castello.css~	backup (~)
+Cadore0001/css_pilo/stile_damos.css~	backup (~)
+Cadore0001/css_pilo/stile_molina.css~	backup (~)
+Cadore0001/css_pilo/stile_orsola.css~	backup (~)
+Cadore0001/css_pilo/stile_tomb.css~	backup (~)
+Cadore0001/css_segni/default.css~	backup (~)
+Cadore0001/css_segni/stile_bot.css~	backup (~)
+Cadore0001/css_segni/stile_pampa.css~	backup (~)
+Cadore0001/css_segni/stile_segni.css~	backup (~)
+Cadore0001/css_sold/css_dlt.css~	backup (~)
+Cadore0001/css_sold/css_fabbiani.css~	backup (~)
+Cadore0001/css_sold/css_lcoll.css~	backup (~)
+Cadore0001/css_sold/css_lor_inc.css~	backup (~)
+Cadore0001/css_sold/css_palat.css~	backup (~)
+Cadore0001/css_sold/css_statuto.css~	backup (~)
+Cadore0001/css_sold/css_vnz.css~	backup (~)
+Cadore0001/css_sold/default.css~	backup (~)
+Cadore0001/css_sold/stile_bot.css~	backup (~)
+Cadore0001/css_sold/stile_pampa.css~	backup (~)
+Cadore0001/css_statuto/css_dlt.css~	backup (~)
+Cadore0001/css_statuto/css_lor_inc.css~	backup (~)
+Cadore0001/css_statuto/css_palat.css~	backup (~)
+Cadore0001/css_statuto/css_statuto.css~	backup (~)
+Cadore0001/css_statuto/css_vnz.css~	backup (~)
+Cadore0001/css_statuto/default.css~	backup (~)
+Cadore0001/css_statuto/stile_bot.css~	backup (~)
+Cadore0001/css_statuto/stile_pampa.css~	backup (~)
+Cadore0001/css_taia/default.css~	backup (~)
+Cadore0001/css_taia/stile_berenger.css~	backup (~)
+Cadore0001/css_taia/stile_bot.css~	backup (~)
+Cadore0001/css_taia/stile_castello.css~	backup (~)
+Cadore0001/css_taia/stile_damos.css~	backup (~)
+Cadore0001/css_taia/stile_molina.css~	backup (~)
+Cadore0001/css_taia/stile_orsola.css~	backup (~)
+Cadore0001/css_taia/stile_pilo.css~	backup (~)
+Cadore0001/css_taia/stile_taia.css~	backup (~)
+Cadore0001/css_taia/stile_tomb.css~	backup (~)
+Cadore0001/css_varmo/css_dlt.css~	backup (~)
+Cadore0001/css_varmo/css_lor_inc.css~	backup (~)
+Cadore0001/css_varmo/css_palat.css~	backup (~)
+Cadore0001/css_varmo/css_vnz.css~	backup (~)
+Cadore0001/css_varmo/default.css~	backup (~)
+Cadore0001/css_varmo/stile_bot.css~	backup (~)
+Cadore0001/css_varmo/stile_pampa.css~	backup (~)
+Cadore0001/css_zang/stile_pampa.css~	backup (~)
+Cadore_img/001/autoviewer.swf	extension not allowed: .swf
+Cadore_img/001/gallery.xml	extension not allowed: .xml
+Cadore_img/001/images/Thumbs.db	extension not allowed: .db
+Cadore_img/002/css_sorelle/css_dlt.css~	backup (~)
+Cadore_img/002/css_sorelle/css_fabbiani.css~	backup (~)
+Cadore_img/002/css_sorelle/css_furto.css~	backup (~)
+Cadore_img/002/css_sorelle/css_lcoll.css~	backup (~)
+Cadore_img/002/css_sorelle/css_lor_inc.css~	backup (~)
+Cadore_img/002/css_sorelle/css_palat.css~	backup (~)
+Cadore_img/002/css_sorelle/css_Pellegrini.css~	backup (~)
+Cadore_img/002/css_sorelle/css_sold.css~	backup (~)
+Cadore_img/002/css_sorelle/css_statuto.css~	backup (~)
+Cadore_img/002/css_sorelle/css_vnz.css~	backup (~)
+Cadore_img/002/css_sorelle/default.css~	backup (~)
+Cadore_img/002/css_sorelle/stile_bot.css~	backup (~)
+Cadore_img/002/css_sorelle/stile_pampa.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_cadorino.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_dlt.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_fabbiani.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_furto.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_lcoll.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_lor_inc.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_palat.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_Pellegrini.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_sold.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_sorelle.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_statuto.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/css_vnz.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/default.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/stile_bot.css~	backup (~)
+Cadore_img/cadorino/css_cadorino/stile_pampa.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_cadorino.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_dlt.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_fabbiani.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_furto.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_lcoll.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_lor_inc.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_palat.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_Pellegrini.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_sold.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_sorelle.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_statuto.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/css_vnz.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/default.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/stile_bot.css~	backup (~)
+Cadore_img/lorenzago/css_cadorino/stile_pampa.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/cadorino.html~	backup (~)
+Cadore_img/old cadorino 22-02-2021/cartina.html~	backup (~)
+Cadore_img/old cadorino 22-02-2021/CARTINA.html~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_cadorino.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_dlt.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_fabbiani.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_furto.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_lcoll.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_lor_inc.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_palat.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_Pellegrini.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_sold.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_sorelle.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_statuto.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/css_vnz.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/default.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/stile_bot.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/css_cadorino/stile_pampa.css~	backup (~)
+Cadore_img/old cadorino 22-02-2021/Le_due_sorelle.html~	backup (~)
+Cadore_img/soslupo/css_soslupo/css_dlt.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/css_fabbiani.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/css_furto.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/css_lcoll.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/css_lor_inc.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/css_palat.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/css_Pellegrini.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/css_sold.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/css_statuto.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/css_vnz.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/default.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/stile_bot.css~	backup (~)
+Cadore_img/soslupo/css_soslupo/stile_pampa.css~	backup (~)
+charlots/Les_Charlots_fonl_l_espagne.avi	extension not allowed: .avi
+cont/contact.php	extension not allowed: .php
+cont/contact.php~	backup (~)
+cont/Untitled Document~	backup (~)
+contattaci/contact.php	extension not allowed: .php
+contattaci/css/stile_bot.css~	backup (~)
+contattaci/css/templatemo_style.css~	backup (~)
+contattaci/css_grazie/stile.css~	backup (~)
+contattaci/css_grazie/stile_links.css~	backup (~)
+contattaci/css_grazie/stile_pampa.css~	backup (~)
+contattaci/js/jquery-1.2.6.min.js~	backup (~)
+contattaci/js/jquery.easing.1.3.js~	backup (~)
+contattaci/js/jquery.kwicks-1.5.1.js~	backup (~)
+contattaci/js/jquery.kwicks-1.5.1.pack.js~	backup (~)
+contattaci/js/jquery.min.js~	backup (~)
+contattaci/js/slimbox2.js~	backup (~)
+contattaci/orig -contact.php	extension not allowed: .php
+contattaci_old/Contact.html~	backup (~)
+contattaci_old/contact.html~	backup (~)
+contattaci_old/contact.php	extension not allowed: .php
+contattaci_old/contact.php~	backup (~)
+contattaci_old/css/templatemo_style.css~	backup (~)
+contattaci_old/css_grazie/stile.css~	backup (~)
+contattaci_old/css_grazie/stile_links.css~	backup (~)
+contattaci_old/css_grazie/stile_pampa.css~	backup (~)
+contattaci_old/index (copy).html~	backup (~)
+contattaci_old/index-2222.html~	backup (~)
+contattaci_old/js/jquery-1.2.6.min.js~	backup (~)
+contattaci_old/js/jquery.easing.1.3.js~	backup (~)
+contattaci_old/js/jquery.kwicks-1.5.1.js~	backup (~)
+contattaci_old/js/jquery.kwicks-1.5.1.pack.js~	backup (~)
+contattaci_old/js/jquery.min.js~	backup (~)
+contattaci_old/js/slimbox2.js~	backup (~)
+contattaci_old/orig -contact.php	extension not allowed: .php
+contattaci_old/Zibaldone.html~	backup (~)
+corrieredellealpi/css_orso/css_dlt.css~	backup (~)
+corrieredellealpi/css_orso/css_fabbiani.css~	backup (~)
+corrieredellealpi/css_orso/css_lcoll.css~	backup (~)
+corrieredellealpi/css_orso/css_lor_inc.css~	backup (~)
+corrieredellealpi/css_orso/css_orso.css~	backup (~)
+corrieredellealpi/css_orso/css_palat.css~	backup (~)
+corrieredellealpi/css_orso/css_Pellegrini.css~	backup (~)
+corrieredellealpi/css_orso/css_sold.css~	backup (~)
+corrieredellealpi/css_orso/css_statuto.css~	backup (~)
+corrieredellealpi/css_orso/css_vnz.css~	backup (~)
+corrieredellealpi/css_orso/default.css~	backup (~)
+corrieredellealpi/css_orso/stile_bot.css~	backup (~)
+corrieredellealpi/css_orso/stile_pampa.css~	backup (~)
+css_err404/default.css~	backup (~)
+css_err404/stile_berenger.css~	backup (~)
+css_err404/stile_bot.css~	backup (~)
+css_err404/stile_castello.css~	backup (~)
+css_err404/stile_err404.css~	backup (~)
+css_err404/stile_orsola.css~	backup (~)
+css_err404/stile_tomb.css~	backup (~)
+css_img/stile.css~	backup (~)
+css_img/stile_img.css~	backup (~)
+css_img/stile_links.css~	backup (~)
+css_img/stile_pampa.css~	backup (~)
+favicon.ico	extension not allowed: .ico
+Flex001/Ciani/Ciani.html~	backup (~)
+Flex001/Ciani/Don_Valentino.html~	backup (~)
+Flex001/Ciani/dynamic.php	extension not allowed: .php
+Flex001/Ciani/dynamic.php Filippo_Mainardi.html history index (copy).html index.html indice_files js mnd.html pdf PDFViewer.swf prova.html Readme.doc styles swfobject.js Tappa 1_index.html xml	extension not allowed: .html xml
+Flex001/Ciani/pdf/404.swf	extension not allowed: .swf
+Flex001/Ciani/pdf/ciani.swf	extension not allowed: .swf
+Flex001/Ciani/PDFViewer.swf	extension not allowed: .swf
+Flex001/Ciani/styles/layout.css~	backup (~)
+Flex001/Ciani/xml/deepspace.xml	extension not allowed: .xml
+Flex001/Ciani/xml/default.xml	extension not allowed: .xml
+Flex001/Ciani/xml/plaingray.xml	extension not allowed: .xml
+Flex001/Ciani/xml/rusty.xml	extension not allowed: .xml
+Flex001/Ciani/xml/windshield.xml	extension not allowed: .xml
+Flex001/DonValentino/Don_Valentino.html~	backup (~)
+Flex001/DonValentino/dynamic.php	extension not allowed: .php
+Flex001/DonValentino/dynamic.php Filippo_Mainardi.html history index (copy).html index.html indice_files js mnd.html pdf PDFViewer.swf prova.html Readme.doc styles swfobject.js Tappa 1_index.html xml	extension not allowed: .html xml
+Flex001/DonValentino/pdf/404.swf	extension not allowed: .swf
+Flex001/DonValentino/pdf/donval.swf	extension not allowed: .swf
+Flex001/DonValentino/PDFViewer.swf	extension not allowed: .swf
+Flex001/DonValentino/styles/layout.css~	backup (~)
+Flex001/DonValentino/xml/deepspace.xml	extension not allowed: .xml
+Flex001/DonValentino/xml/default.xml	extension not allowed: .xml
+Flex001/DonValentino/xml/plaingray.xml	extension not allowed: .xml
+Flex001/DonValentino/xml/rusty.xml	extension not allowed: .xml
+Flex001/DonValentino/xml/windshield.xml	extension not allowed: .xml
+images000/img1jpg	extension not allowed: (none)
+Lorenzago_img/gallery.xml	extension not allowed: .xml
+Lorenzago_img/imgs/Thumbs.db	extension not allowed: .db
+Lorenzago_img/TiltViewer.swf	extension not allowed: .swf
+magnamater.org/.htaccess	hidden/skip name
+magnamater.org/diaporama_Yannis-2/assets/sass/base/_page.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/base/_reset.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/base/_typography.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/components/_actions.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/components/_button.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/components/_form.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/components/_icon.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/components/_icons.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/components/_list.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/components/_panel.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/components/_poptrox-popup.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/components/_table.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/layout/_footer.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/layout/_header.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/layout/_main.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/layout/_wrapper.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/libs/_breakpoints.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/libs/_functions.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/libs/_mixins.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/libs/_vars.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/libs/_vendor.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/main.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis-2/assets/sass/noscript.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/base/_page.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/base/_reset.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/base/_typography.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/components/_actions.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/components/_button.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/components/_form.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/components/_icon.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/components/_icons.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/components/_list.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/components/_panel.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/components/_poptrox-popup.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/components/_table.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/layout/_footer.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/layout/_header.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/layout/_main.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/layout/_wrapper.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/libs/_breakpoints.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/libs/_functions.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/libs/_mixins.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/libs/_vars.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/libs/_vendor.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/main.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannis/assets/sass/noscript.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/base/_page.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/base/_reset.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/base/_typography.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/components/_actions.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/components/_button.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/components/_form.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/components/_icon.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/components/_icons.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/components/_list.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/components/_panel.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/components/_poptrox-popup.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/components/_table.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/layout/_footer.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/layout/_header.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/layout/_main.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/layout/_wrapper.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/libs/_breakpoints.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/libs/_functions.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/libs/_mixins.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/libs/_vars.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/libs/_vendor.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/main.scss	extension not allowed: .scss
+magnamater.org/diaporama_Yannisyanimals/assets/sass/noscript.scss	extension not allowed: .scss
+magnamater.org/dist-yannis/Font-Awesome-4.7/CONTRIBUTING.md	extension not allowed: .md
+magnamater.org/dist-yannis/Font-Awesome-4.7/HELP-US-OUT.txt	extension not allowed: .txt
+magnamater.org/dist-yannis/Font-Awesome-4.7/README.md	extension not allowed: .md
+magnamater.org/old index/0ld index.htm - 29082019	extension not allowed: .htm - 29082019
+magnamater.org/old index/old - index.html 29122019	extension not allowed: .html 29122019
+magnamater.org/old index/old default.css 28122019	extension not allowed: .css 28122019
+magnamater.org/old index/old default.css 29 122019	extension not allowed: .css 29 122019
+magnamater.org/old index/old index 15 02 2020  .htmlold	extension not allowed: .htmlold
+magnamater.org/old index/old index.html - 28122019 2	extension not allowed: .html - 28122019 2
+magnamater.org/old index/old index.html 201019	extension not allowed: .html 201019
+magnamater.org/rita-01.zip	extension not allowed: .zip
+magnamater.org/rita-02.zip	extension not allowed: .zip
+Maildir/new/1755444217.V91I69a231f5M466361.sitea-web236.eigbox.net	extension not allowed: .net
+Maildir/new/1755445168.V10000bI6d49f1a8M628316.sitea-web238.eigbox.net	extension not allowed: .net
+Maildir/new/1755610401.V83I6d920e74M343825.sitea-web234.eigbox.net	extension not allowed: .net
+Maildir/new/1755611152.V90I6de6db60M655593.sitea-web233.eigbox.net	extension not allowed: .net
+Maildir/new/1755715799.V90I6daa3df5M257078.sitea-web233.eigbox.net	extension not allowed: .net
+Maildir/new/1755716667.V93I6daa6e85M800056.sitea-web235.eigbox.net	extension not allowed: .net
+Maildir/new/1755809493.V83I6b1f968bM468579.sitea-web234.eigbox.net	extension not allowed: .net
+Maildir/new/1755810288.V91I6dadb59fM260602.sitea-web237.eigbox.net	extension not allowed: .net
+Maildir/new/1755945678.V91I6d8dc2b5M527293.sitea-web236.eigbox.net	extension not allowed: .net
+Maildir/new/1755946298.V91I6841bab6M717277.sitea-web236.eigbox.net	extension not allowed: .net
+Maildir/new/1758073271.V90I6baea1d7M844017.sitea-web237.eigbox.net	extension not allowed: .net
+Maildir/new/1758133586.V96I69c70381M749562.sitea-web235.eigbox.net	extension not allowed: .net
+Maildir/new/1758260507.V96I6de6c28cM309088.sitea-web235.eigbox.net	extension not allowed: .net
+Maildir/new/1758304213.V91I682e0d4bM211267.sitea-web233.eigbox.net	extension not allowed: .net
+Maildir/new/1758411165.V90I68f45ffeM640550.sitea-web237.eigbox.net	extension not allowed: .net
+Maildir/new/1758455637.V91I6812cd7dM780293.sitea-web233.eigbox.net	extension not allowed: .net
+Maildir/new/1758581694.V91I6c25f708M239779.sitea-web236.eigbox.net	extension not allowed: .net
+Maildir/new/1758679371.V90I6ad41a55M631693.sitea-web237.eigbox.net	extension not allowed: .net
+Maildir/new/1758790147.V90I6a5bd492M599195.sitea-web237.eigbox.net	extension not allowed: .net
+Maildir/new/1758917621.V96I695ee446M493371.sitea-web235.eigbox.net	extension not allowed: .net
+Maildir/new/1758959267.V91I68790317M222674.sitea-web236.eigbox.net	extension not allowed: .net
+Maildir/new/1759044053.V96I6d8a552fM400504.sitea-web235.eigbox.net	extension not allowed: .net
+Maildir/new/1759085263.V91I6a64eaffM940005.sitea-web233.eigbox.net	extension not allowed: .net
+Maildir/new/1759181623.V96I6de19971M12079.sitea-web235.eigbox.net	extension not allowed: .net
+Maildir/new/1761280368.V90I6923d284M892549.sitea-web237.eigbox.net	extension not allowed: .net
+Maildir/new/1764649560.V91I6910a71aM807330.sitea-web233.eigbox.net	extension not allowed: .net
+Maildir/new/1767624327.V66I69ea5e2dM740967.sitea-web235.eigbox.net	extension not allowed: .net
+protetto/.htaccess	hidden/skip name
+protetto/.htpasswd	hidden/skip name
+protetto/2Accordo_Cadore_RDC/R: Re: R: RE: Richiesta.eml	extension not allowed: .eml
+protetto/2Accordo_Cadore_RDC/Richiesta_accordo.eml	extension not allowed: .eml
+protetto/Accordo_Cadore_RDC/R: Re: R: RE: Richiesta.eml	extension not allowed: .eml
+protetto/Accordo_Cadore_RDC/Richiesta_accordo.eml	extension not allowed: .eml
+sospesa    gen0001/css_adam/default.css~	backup (~)
+sospesa    gen0001/css_adam/stile_Arrigo.css~	backup (~)
+sospesa    gen0001/css_adam/stile_celti.css~	backup (~)
+sospesa    gen0001/css_adam/stile_gera.css~	backup (~)
+sospesa    gen0001/css_adam/stile_rusecco.css~	backup (~)
+sospesa    gen0001/css_adam/stile_soldan.css~	backup (~)
+sospesa    gen0001/css_adam/stile_vettori.css~	backup (~)
+sospesa    gen0001/css_adam/stile_zand.css~	backup (~)
+sospesa    gen0001/css_adam/Zandonella d.Aquila.doc	extension not allowed: .doc
+sospesa    gen0001/css_fabris/default.css~	backup (~)
+sospesa    gen0001/css_fabris/stile_Arrigo.css~	backup (~)
+sospesa    gen0001/css_fabris/stile_celti.css~	backup (~)
+sospesa    gen0001/css_fabris/stile_rusecco.css~	backup (~)
+sospesa    gen0001/css_fabris/stile_soldan.css~	backup (~)
+sospesa    gen0001/css_fabris/stile_zand.css~	backup (~)
+sospesa    gen0001/css_fabris/Zandonella d.Aquila.doc	extension not allowed: .doc
+sospesa    gen0001/css_gera/default.css~	backup (~)
+sospesa    gen0001/css_gera/stile_Arrigo.css~	backup (~)
+sospesa    gen0001/css_gera/stile_celti.css~	backup (~)
+sospesa    gen0001/css_gera/stile_rusecco.css~	backup (~)
+sospesa    gen0001/css_gera/stile_soldan.css~	backup (~)
+sospesa    gen0001/css_gera/stile_vettori.css~	backup (~)
+sospesa    gen0001/css_gera/stile_zand.css~	backup (~)
+sospesa    gen0001/css_gera/Zandonella d.Aquila.doc	extension not allowed: .doc
+sospesa    gen0001/css_peliz/default.css~	backup (~)
+sospesa    gen0001/css_peliz/stile_Arrigo.css~	backup (~)
+sospesa    gen0001/css_peliz/stile_celti.css~	backup (~)
+sospesa    gen0001/css_peliz/stile_gera.css~	backup (~)
+sospesa    gen0001/css_peliz/stile_rusecco.css~	backup (~)
+sospesa    gen0001/css_peliz/stile_soldan.css~	backup (~)
+sospesa    gen0001/css_peliz/stile_vettori.css~	backup (~)
+sospesa    gen0001/css_peliz/stile_zand.css~	backup (~)
+sospesa    gen0001/css_peliz/Zandonella d.Aquila.doc	extension not allowed: .doc
+sospesa    gen0001/css_rita/default.css~	backup (~)
+sospesa    gen0001/css_rita/stile_Arrigo.css~	backup (~)
+sospesa    gen0001/css_rita/stile_celti.css~	backup (~)
+sospesa    gen0001/css_rita/stile_css_cimiterovecchio.css~	backup (~)
+sospesa    gen0001/css_rita/stile_css_rita.css~	backup (~)
+sospesa    gen0001/css_rita/stile_rusecco.css~	backup (~)
+sospesa    gen0001/css_soldan/default.css~	backup (~)
+sospesa    gen0001/css_soldan/stile_Arrigo.css~	backup (~)
+sospesa    gen0001/css_soldan/stile_celti.css~	backup (~)
+sospesa    gen0001/css_soldan/stile_rusecco.css~	backup (~)
+sospesa    gen0001/css_soldan/stile_soldan.css~	backup (~)
+sospesa    gen0001/css_vettori/default.css~	backup (~)
+sospesa    gen0001/css_vettori/stile_Arrigo.css~	backup (~)
+sospesa    gen0001/css_vettori/stile_celti.css~	backup (~)
+sospesa    gen0001/css_vettori/stile_rusecco.css~	backup (~)
+sospesa    gen0001/css_vettori/stile_soldan.css~	backup (~)
+sospesa    gen0001/css_vettori/stile_zand.css~	backup (~)
+sospesa    gen0001/css_vettori/Zandonella d.Aquila.doc	extension not allowed: .doc
+sospesa    gen0001/css_zand/default.css~	backup (~)
+sospesa    gen0001/css_zand/stile_Arrigo.css~	backup (~)
+sospesa    gen0001/css_zand/stile_celti.css~	backup (~)
+sospesa    gen0001/css_zand/stile_rusecco.css~	backup (~)
+sospesa    gen0001/css_zand/stile_soldan.css~	backup (~)
+sospesa    gen0001/css_zand/stile_zand.css~	backup (~)
+sospesa    gen0001/css_zand/Zandonella d.Aquila.doc	extension not allowed: .doc
+sospesa  * genealogia.xxx	extension not allowed: .xxx
+sospeso *** index.xxx	extension not allowed: .xxx
+z-old/genealogia-old-2.bak	backup suffix .bak
+z-old/genealogia.13052017	extension not allowed: .13052017
+z-old/old-favicon.ico	extension not allowed: .ico
+z-old/old-immagini.18022021html	extension not allowed: .18022021html
+z-old/old_css_gen/stile.css~	backup (~)
+z-old/old_css_gen/stile_gen.css~	backup (~)
+z-old/old_css_gen/stile_pampa.css~	backup (~)
+z-old/simple-jquery-slideshow/license.txt	extension not allowed: .txt
+z-old/simple-jquery-slideshow/README.markdown	extension not allowed: .markdown
+z-old/stilex.css - old 14 07 2018	extension not allowed: .css - old 14 07 2018
+z-old/zibaldonecadorino/old index/zibaldonecadorino-old.old	backup suffix .old
+z-old/zibaldonecadorino/zc0001/css_Arrigo/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Arrigo/stile_rusecco.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_berenger/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_berenger/stile_bot.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_berenger/stile_castello.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_berenger/stile_tomb.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_celti/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_celti/stile_Arrigo.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_celti/stile_rusecco.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_cimiterovecchio/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_cimiterovecchio/stile_Arrigo.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_cimiterovecchio/stile_celti.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_cimiterovecchio/stile_rusecco.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_comune/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_comune/stile_Arrigo.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_comune/stile_rusecco.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_cortina/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_cortina/stile_pod.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_cortina/stile_Streghe.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Da_Rin/stile-zibaldone.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Da_Rin/stile.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Da_Rin/stile_img.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Da_Rin/stile_links.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Da_Rin/stile_pampa.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Da_Rin/stile_stemma.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_daronco/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_daronco/stile_Arrigo.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_daronco/stile_rusecco.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/stile_adam.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/stile_Arrigo.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/stile_celti.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/stile_gera.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/stile_gogna.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/stile_rusecco.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/stile_soldan.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/stile_vettori.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/stile_zand.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_gogna/Zandonella d.Aquila.doc	extension not allowed: .doc
+z-old/zibaldonecadorino/zc0001/css_Jacobi/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Jacobi/stile_Arrigo.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Jacobi/stile_Jacobi.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Jacobi/stile_rusecco.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_lor/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_mpiazza/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_mpiazza/stile_berenger.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_mpiazza/stile_bot.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_mpiazza/stile_castello.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_mpiazza/stile_tomb.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_musei/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_musei/stile_pod.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_musei/stile_Streghe.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_native/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_native/stile_berenger.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_native/stile_bot.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_native/stile_castello.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_native/stile_cron.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_native/stile_native.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_native/stile_tomb.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_pod/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_quercus/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_quercus/stile_Arrigo.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_quercus/stile_celti.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_quercus/stile_css_cimiterovecchio.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_quercus/stile_rusecco.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_rusecco/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_SanSeb/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_SanSeb/stile_berenger.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_SanSeb/stile_bot.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_SanSeb/stile_castello.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_SanSeb/stile_mpiazza.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_SanSeb/stile_tomb.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_sorapis/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_sorapis/stile_berenger.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_sorapis/stile_bot.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_sorapis/stile_castello.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_sorapis/stile_cron.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_sorapis/stile_tomb.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Streghe/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Streghe/stile_pod.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Streghe/stile_Streghe.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_tomb/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_tomb/stile_bot.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_tomb/stile_castello.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_tomb/stile_tomb.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Tomba/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Tomba/stile_berenger.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Tomba/stile_bot.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Tomba/stile_castello.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Tomba/stile_mpiazza.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Tomba/stile_SanSeb.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_Tomba/stile_tomb.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_zibaldone/stile-zibaldone.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_zibaldone/stile.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_zibaldone/stile_img.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_zibaldone/stile_links.css~	backup (~)
+z-old/zibaldonecadorino/zc0001/css_zibaldone/stile_pampa.css~	backup (~)
+z-old/zibaldonecadorino/zc0002/css_lupo/default.css~	backup (~)
+z-old/zibaldonecadorino/zc0002/css_lupo/stile_berenger.css~	backup (~)
+z-old/zibaldonecadorino/zc0002/css_lupo/stile_bot.css~	backup (~)
+z-old/zibaldonecadorino/zc0002/css_lupo/stile_castello.css~	backup (~)
+z-old/zibaldonecadorino/zc0002/css_lupo/stile_damos.css~	backup (~)
+z-old/zibaldonecadorino/zc0002/css_lupo/stile_molina.css~	backup (~)
+z-old/zibaldonecadorino/zc0002/css_lupo/stile_orsola.css~	backup (~)
+z-old/zibaldonecadorino/zc0002/css_lupo/stile_pilo.css~	backup (~)
+z-old/zibaldonecadorino/zc0002/css_lupo/stile_tomb.css~	backup (~)
+zandonella/zandonella.zip	extension not allowed: .zip
+zibaldonecadorino/old index/zibaldonecadorino-old.old	backup suffix .old
+zibaldonecadorino/zc0001/css_Arrigo/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_Arrigo/stile_rusecco.css~	backup (~)
+zibaldonecadorino/zc0001/css_berenger/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_berenger/stile_bot.css~	backup (~)
+zibaldonecadorino/zc0001/css_berenger/stile_castello.css~	backup (~)
+zibaldonecadorino/zc0001/css_berenger/stile_tomb.css~	backup (~)
+zibaldonecadorino/zc0001/css_celti/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_celti/stile_Arrigo.css~	backup (~)
+zibaldonecadorino/zc0001/css_celti/stile_rusecco.css~	backup (~)
+zibaldonecadorino/zc0001/css_cimiterovecchio/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_cimiterovecchio/stile_Arrigo.css~	backup (~)
+zibaldonecadorino/zc0001/css_cimiterovecchio/stile_celti.css~	backup (~)
+zibaldonecadorino/zc0001/css_cimiterovecchio/stile_rusecco.css~	backup (~)
+zibaldonecadorino/zc0001/css_comune/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_comune/stile_Arrigo.css~	backup (~)
+zibaldonecadorino/zc0001/css_comune/stile_rusecco.css~	backup (~)
+zibaldonecadorino/zc0001/css_cortina/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_cortina/stile_pod.css~	backup (~)
+zibaldonecadorino/zc0001/css_cortina/stile_Streghe.css~	backup (~)
+zibaldonecadorino/zc0001/css_Da_Rin/stile-zibaldone.css~	backup (~)
+zibaldonecadorino/zc0001/css_Da_Rin/stile.css~	backup (~)
+zibaldonecadorino/zc0001/css_Da_Rin/stile_img.css~	backup (~)
+zibaldonecadorino/zc0001/css_Da_Rin/stile_links.css~	backup (~)
+zibaldonecadorino/zc0001/css_Da_Rin/stile_pampa.css~	backup (~)
+zibaldonecadorino/zc0001/css_Da_Rin/stile_stemma.css~	backup (~)
+zibaldonecadorino/zc0001/css_daronco/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_daronco/stile_Arrigo.css~	backup (~)
+zibaldonecadorino/zc0001/css_daronco/stile_rusecco.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/stile_adam.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/stile_Arrigo.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/stile_celti.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/stile_gera.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/stile_gogna.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/stile_rusecco.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/stile_soldan.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/stile_vettori.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/stile_zand.css~	backup (~)
+zibaldonecadorino/zc0001/css_gogna/Zandonella d.Aquila.doc	extension not allowed: .doc
+zibaldonecadorino/zc0001/css_Jacobi/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_Jacobi/stile_Arrigo.css~	backup (~)
+zibaldonecadorino/zc0001/css_Jacobi/stile_Jacobi.css~	backup (~)
+zibaldonecadorino/zc0001/css_Jacobi/stile_rusecco.css~	backup (~)
+zibaldonecadorino/zc0001/css_lor/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_mpiazza/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_mpiazza/stile_berenger.css~	backup (~)
+zibaldonecadorino/zc0001/css_mpiazza/stile_bot.css~	backup (~)
+zibaldonecadorino/zc0001/css_mpiazza/stile_castello.css~	backup (~)
+zibaldonecadorino/zc0001/css_mpiazza/stile_tomb.css~	backup (~)
+zibaldonecadorino/zc0001/css_native/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_native/stile_berenger.css~	backup (~)
+zibaldonecadorino/zc0001/css_native/stile_bot.css~	backup (~)
+zibaldonecadorino/zc0001/css_native/stile_castello.css~	backup (~)
+zibaldonecadorino/zc0001/css_native/stile_cron.css~	backup (~)
+zibaldonecadorino/zc0001/css_native/stile_native.css~	backup (~)
+zibaldonecadorino/zc0001/css_native/stile_tomb.css~	backup (~)
+zibaldonecadorino/zc0001/css_pod/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_quercus/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_quercus/stile_Arrigo.css~	backup (~)
+zibaldonecadorino/zc0001/css_quercus/stile_celti.css~	backup (~)
+zibaldonecadorino/zc0001/css_quercus/stile_css_cimiterovecchio.css~	backup (~)
+zibaldonecadorino/zc0001/css_quercus/stile_rusecco.css~	backup (~)
+zibaldonecadorino/zc0001/css_rusecco/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_SanSeb/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_SanSeb/stile_berenger.css~	backup (~)
+zibaldonecadorino/zc0001/css_SanSeb/stile_bot.css~	backup (~)
+zibaldonecadorino/zc0001/css_SanSeb/stile_castello.css~	backup (~)
+zibaldonecadorino/zc0001/css_SanSeb/stile_mpiazza.css~	backup (~)
+zibaldonecadorino/zc0001/css_SanSeb/stile_tomb.css~	backup (~)
+zibaldonecadorino/zc0001/css_sorapis/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_sorapis/stile_berenger.css~	backup (~)
+zibaldonecadorino/zc0001/css_sorapis/stile_bot.css~	backup (~)
+zibaldonecadorino/zc0001/css_sorapis/stile_castello.css~	backup (~)
+zibaldonecadorino/zc0001/css_sorapis/stile_cron.css~	backup (~)
+zibaldonecadorino/zc0001/css_sorapis/stile_tomb.css~	backup (~)
+zibaldonecadorino/zc0001/css_Streghe/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_Streghe/stile_pod.css~	backup (~)
+zibaldonecadorino/zc0001/css_Streghe/stile_Streghe.css~	backup (~)
+zibaldonecadorino/zc0001/css_tomb/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_tomb/stile_bot.css~	backup (~)
+zibaldonecadorino/zc0001/css_tomb/stile_castello.css~	backup (~)
+zibaldonecadorino/zc0001/css_tomb/stile_tomb.css~	backup (~)
+zibaldonecadorino/zc0001/css_Tomba/default.css~	backup (~)
+zibaldonecadorino/zc0001/css_Tomba/stile_berenger.css~	backup (~)
+zibaldonecadorino/zc0001/css_Tomba/stile_bot.css~	backup (~)
+zibaldonecadorino/zc0001/css_Tomba/stile_castello.css~	backup (~)
+zibaldonecadorino/zc0001/css_Tomba/stile_mpiazza.css~	backup (~)
+zibaldonecadorino/zc0001/css_Tomba/stile_SanSeb.css~	backup (~)
+zibaldonecadorino/zc0001/css_Tomba/stile_tomb.css~	backup (~)
+zibaldonecadorino/zc0001/css_zibaldone/stile-zibaldone.css~	backup (~)
+zibaldonecadorino/zc0001/css_zibaldone/stile.css~	backup (~)
+zibaldonecadorino/zc0001/css_zibaldone/stile_img.css~	backup (~)
+zibaldonecadorino/zc0001/css_zibaldone/stile_links.css~	backup (~)
+zibaldonecadorino/zc0001/css_zibaldone/stile_pampa.css~	backup (~)
+zibaldonecadorino/zc0001/old musei cadorini. old html	extension not allowed: . old html
+zibaldonecadorino/zc0002/css_lupo/default.css~	backup (~)
+zibaldonecadorino/zc0002/css_lupo/stile_berenger.css~	backup (~)
+zibaldonecadorino/zc0002/css_lupo/stile_bot.css~	backup (~)
+zibaldonecadorino/zc0002/css_lupo/stile_castello.css~	backup (~)
+zibaldonecadorino/zc0002/css_lupo/stile_damos.css~	backup (~)
+zibaldonecadorino/zc0002/css_lupo/stile_molina.css~	backup (~)
+zibaldonecadorino/zc0002/css_lupo/stile_orsola.css~	backup (~)
+zibaldonecadorino/zc0002/css_lupo/stile_pilo.css~	backup (~)
+zibaldonecadorino/zc0002/css_lupo/stile_tomb.css~	backup (~)
+ZZZ_old_pages/ardica.org_sitemap.xml.old	backup suffix .old
+ZZZ_old_pages/diaporama_old/Lorenzago/dewslider.swf	extension not allowed: .swf
+ZZZ_old_pages/diaporama_old/Lorenzago/dewslider.xml	extension not allowed: .xml
+ZZZ_old_pages/index-bk.txt	extension not allowed: .txt

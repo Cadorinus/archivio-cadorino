@@ -1,0 +1,32 @@
+ul {
+  margin: 0;
+}
+ul li {
+  display: inline-block;
+  list-style: none;
+}
+
+.product-media {
+  position: relative;
+}
+
+
+}
+
+.gallery-images {
+  margin-bottom: center;
+
+  
+}
+.gallery-images img {
+  display: none;
+    margin-left: 300px;
+  
+}
+.gallery-images img.visible {
+  display: block;
+}
+.gallery-images-thumbnails img {
+  max-width: 200px;
+  height: auto;
+}

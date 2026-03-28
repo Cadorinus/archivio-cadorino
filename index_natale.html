@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html >
+<!--
+
+Titlo      : Arichivo Digitale Cadorino
+
+-->
+
+<html xmlns="http://www.archiviodigitalecadorino.org">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <title>Archivio digitale cadorino</title>
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <link href="default.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+
+
+
+<!--Simply copy and paste into <BODY>  
+     Just above the </BODY> tag. -->
+
+<SCRIPT type="text/javascript">
+/*
+Snow Fall 1 - no images - Java Script
+Visit http://rainbow.arch.scriptmania.com/scripts/
+  for this script and many more
+*/
+
+// Set the number of snowflakes (more than 30 - 40 not recommended)
+var snowmax=35
+
+// Set the colors for the snow. Add as many colors as you like
+var snowcolor=new Array("#aaaacc","#ddddff","#ccccdd","#f3f3f3","#f0ffff")
+
+// Set the fonts, that create the snowflakes. Add as many fonts as you like
+var snowtype=new Array("Times","Arial","Times","Verdana")
+
+// Set the letter that creates your snowflake (recommended: * )
+var snowletter="*"
+
+// Set the speed of sinking (recommended values range from 0.3 to 2)
+var sinkspeed=0.6
+
+// Set the maximum-size of your snowflakes
+var snowmaxsize=30
+
+// Set the minimal-size of your snowflakes
+var snowminsize=8
+
+// Set the snowing-zone
+// Set 1 for all-over-snowing, set 2 for left-side-snowing
+// Set 3 for center-snowing, set 4 for right-side-snowing
+var snowingzone=1
+
+///////////////////////////////////////////////////////////////////////////
+// CONFIGURATION ENDS HERE
+///////////////////////////////////////////////////////////////////////////
+
+
+// Do not edit below this line
+var snow=new Array()
+var marginbottom
+var marginright
+var timer
+var i_snow=0
+var x_mv=new Array();
+var crds=new Array();
+var lftrght=new Array();
+var browserinfos=navigator.userAgent
+var ie5=document.all&&document.getElementById&&!browserinfos.match(/Opera/)
+var ns6=document.getElementById&&!document.all
+var opera=browserinfos.match(/Opera/)
+var browserok=ie5||ns6||opera
+
+function randommaker(range) {
+        rand=Math.floor(range*Math.random())
+    return rand
+}
+
+function initsnow() {
+        if (ie5 || opera) {
+                marginbottom = document.body.scrollHeight
+                marginright = document.body.clientWidth-15
+        }
+        else if (ns6) {
+                marginbottom = document.body.scrollHeight
+                marginright = window.innerWidth-15
+        }
+        var snowsizerange=snowmaxsize-snowminsize
+        for (i=0;i<=snowmax;i++) {
+                crds[i] = 0;
+            lftrght[i] = Math.random()*15;
+            x_mv[i] = 0.03 + Math.random()/10;
+                snow[i]=document.getElementById("s"+i)
+                snow[i].style.fontFamily=snowtype[randommaker(snowtype.length)]
+                snow[i].size=randommaker(snowsizerange)+snowminsize
+                snow[i].style.fontSize=snow[i].size+'px';
+                snow[i].style.color=snowcolor[randommaker(snowcolor.length)]
+                snow[i].style.zIndex=1000
+                snow[i].sink=sinkspeed*snow[i].size/5
+                if (snowingzone==1) {snow[i].posx=randommaker(marginright-snow[i].size)}
+                if (snowingzone==2) {snow[i].posx=randommaker(marginright/2-snow[i].size)}
+                if (snowingzone==3) {snow[i].posx=randommaker(marginright/2-snow[i].size)+marginright/4}
+                if (snowingzone==4) {snow[i].posx=randommaker(marginright/2-snow[i].size)+marginright/2}
+                snow[i].posy=randommaker(2*marginbottom-marginbottom-2*snow[i].size)
+                snow[i].style.left=snow[i].posx+'px';
+                snow[i].style.top=snow[i].posy+'px';
+        }
+        movesnow()
+}
+
+function movesnow() {
+        for (i=0;i<=snowmax;i++) {
+                crds[i] += x_mv[i];
+                snow[i].posy+=snow[i].sink
+                snow[i].style.left=snow[i].posx+lftrght[i]*Math.sin(crds[i])+'px';
+                snow[i].style.top=snow[i].posy+'px';
+
+                if (snow[i].posy>=marginbottom-2*snow[i].size || parseInt(snow[i].style.left)>(marginright-3*lftrght[i])){
+                        if (snowingzone==1) {snow[i].posx=randommaker(marginright-snow[i].size)}
+                        if (snowingzone==2) {snow[i].posx=randommaker(marginright/2-snow[i].size)}
+                        if (snowingzone==3) {snow[i].posx=randommaker(marginright/2-snow[i].size)+marginright/4}
+                        if (snowingzone==4) {snow[i].posx=randommaker(marginright/2-snow[i].size)+marginright/2}
+                        snow[i].posy=0
+                }
+        }
+        var timer=setTimeout("movesnow()",50)
+}
+
+for (i=0;i<=snowmax;i++) {
+        document.write("<span id='s"+i+"' style='position:absolute;top:-"+snowmaxsize+"'>"+snowletter+"</span>")
+}
+if (browserok) {
+        window.onload=initsnow
+}
+
+</SCRIPT>
+<p><font face="arial" size="-2">Free JavaScript from </font><br><font face="arial, helvetica" size="-2"><a href="http://rainbow.arch.scriptmania.com/scripts/">Rainbow Arch</a></font></p>
+
+
+
+
+
+
+<div id="wrapper"><!-- start header -->
+<div id="header">
+<div id="menu">
+<ul>
+<li class="http://www.archiviodigitalecadorino.org/"><a href="#">Homepage</a></li>
+<li><a href="indice.html">Indice dei documenti</a></li>
+<li><a href="asc0001/links.html">Links</a></li>
+<!--
+<li><a href="Docs01/lor_cognomi.html" mce_href="Docs01/lor_cognomi.html">Indice dei documenti</a></li>
+-->
+<li class="last"><a href="mailto:archiviodigitalecadorino@live.com">Contact</a></li>
+</ul>
+<!-- <p class="adc-static-note">Modulo non disponibile (versione statica).</p> --></div>
+</div>
+<!-- end header -->
+<div id="logo">
+<h1>Archivio digitale cadorino</h1>
+<h3>
+<p style="margin: 130px 0 0 630px">Vigo di Cadore, 1666</p>
+</h3>
+</div>
+<!-- start page -->
+<div id="page"><!-- start content -->
+<div id="content">
+<div class="post">
+
+<div class="entry">
+<div style="padding-top:1.5em;"></div>
+<p>L'archivio digitale cadorino nasce nella continuit&agrave;, in chiave contemporanea, dell'iniziativa del Prof. Antonio Ronzon e di Don Pietro Da Ronco, con il fine di far conoscere il Cadore e di mantenere vive le sue memorie.</p>
+<p>Allo stesso modo, saremmo grati a tutti i visitatori del nostro Archivio se potessero cooperare all'incremento di questo progetto inviandoci qualunque documento <em>a contenuto libero</em> (articoli, tesi, opuscoli, lettere, manoscritti, cartoline, fotografie, alberi genealogici ecc.).</p>
+<p>I documenti cos&igrave; condivisi, potrebbero essere salvati dalla dispersione e messi a disposizione di coloro che desiderassero approfondire alcuni aspetti della Storia e della Cultura cadorina.</p>
+
+
+<img src="images/timbro-c.jpg" height="180" vspace="2" hspace="350" border="0" width="180">
+
+
+</div>
+</div>
+</div>
+<!-- end content --> <!-- start sidebar -->
+
+<!-- <div id="sidebar"> -->
+
+<ul>
+
+
+<p style="margin-top: 0px">&nbsp;</p>
+
+
+
+<p class="adc-static-note" style="margin:0.5em 0;padding:0.5em;background:#f5f5f5;border:1px solid #ccc;">Ricerca sul server non disponibile in questa versione statica del sito.</p>
+
+
+</ul>
+
+<div style="padding-top:3em;"></div>
+
+<div class="center" align="center">
+
+<!-- <img src="images/timbro-c.jpg" class="floatLeft">  -->
+
+
+
+</div>
+
+</div>
+
+<!-- end sidebar -->
+<div style="clear: both;">&nbsp;</div>
+</div>
+<!-- end page --> <!-- start footer -->
+<div id="footer">
+<div id="footer-wrap">
+<p id="legal">(c) 2012 Archivio digitale cadorino <a> </a></p>
+</div>
+<a> <!-- end footer --> </a></div>
+</div>
+</body>
+</html>

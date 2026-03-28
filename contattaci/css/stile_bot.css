@@ -1,0 +1,171 @@
+
+/*Archivio digitale cadorino */
+
+html, body {
+	height: 100%;
+}
+
+body {
+	margin: 0px;
+	padding: 0px;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	background: #DEDEDE url(img01.png) repeat;
+	font-family: 'Abel', sans-serif;
+	font-size: 15px;
+	color: #8F8F8F;
+}
+
+a1 img {
+	border: none;
+}
+
+
+/** WRAPPER */
+
+#wrapper1 {
+	overflow: hidden;
+	padding: 0px 0px 150px 0px;
+	background: #FFFFFF;
+	flex: 1 0 auto;
+}
+
+.container {
+	width: 940px;
+	margin: 0px auto;
+}
+
+.clearfix {
+	clear: both;
+}
+
+/** HEADER */
+
+
+#header-wrapper1 {
+	overflow: hidden;
+	height: 80px;
+	margin-bottom: 30px;
+	background: url(img01.png) repeat;
+	border-bottom: 1px solid #DAD8D8;
+}
+
+
+#header {
+}
+
+
+
+/** LOGO */
+
+
+
+#logo {
+	position: relative;
+        float: left;
+	width: 385px;
+	height: 80px;
+}
+
+
+#logo h1 {
+	margin-top: 22px;
+	line-height: normal;
+	text-transform: uppercase;
+        font-weight: bold;
+        color: #FFFFFF ;
+        font-size: 17px;           
+
+}
+
+
+#logo  a1 {
+	display: block;
+	padding: 10px 0px 0px 0px;
+      	text-decoration: none;
+	color: #2B2B2B;
+}
+
+
+
+
+
+/** MENU */
+
+#menu {
+	float: right;
+	height: 99px;
+        margin-top: 1.5em;
+}
+
+#menu ul1 {
+	margin: 0px;
+	padding: 20px 0px 0px 0px;
+	list-style: none;
+	line-height: normal;
+}
+
+#menu li1 {
+	float: left;
+	margin: 0px 0px 0px 20px;
+}
+
+#menu a {
+	display: block;
+        font-weight: 600;
+	text-decoration: none;
+	padding: 10px 10px;   /*padding: 5px 10px;   modifica posizione botestagno*/
+	font-size: 16px;
+        color: #FFFFFF;         
+	
+}
+
+#menu a1:hover {
+	text-decoration: underline;
+}
+
+#menu .active a1 {
+	/* border-radius: 5px;*/
+	background: #380000;             
+        color: #FFFFFF;
+}
+
+
+
+
+
+
+
+/** FOOTER */
+
+#footer {
+	overflow: hidden;
+	height: 66px;
+	background: #990909;
+	border-top: 0;
+	width: 100%;
+	max-width: none;
+	box-sizing: border-box;
+	flex-shrink: 0;
+	align-self: stretch;
+}
+
+#footer p {
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	line-height: 66px;
+	color: #FFFFFF;
+	font-size: 12px;
+}
+
+#footer em {
+	font-style: italic;
+	color: #FFFFFF;
+}
+
+#footer a {
+	color: #FFFFFF;
+}
+

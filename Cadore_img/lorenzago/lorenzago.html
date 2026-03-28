@@ -1,0 +1,91 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title></title>
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+<link href="css_cadorino/css_cadorino.css" rel="stylesheet" type="text/css" media="all" />
+<link href='http://fonts.googleapis.com/css?family=Oswald:400,300' rel='stylesheet' type='text/css' />
+<link href='http://fonts.googleapis.com/css?family=Abel|Satisfy' rel='stylesheet' type='text/css' />
+
+<link href='http://fonts.googleapis.com/css?family=Stoke' rel='stylesheet' type='text/css'>
+<link href='http://fonts.googleapis.com/css?family=Merienda' rel='stylesheet' type='text/css'>
+<link href='http://fonts.googleapis.com/css?family=Faster+One' rel='stylesheet' type='text/css'>
+
+
+	<meta charset='utf-8'/>
+	<title>jQuery elevateZoom Demo</title>
+	<script src='jquery-1.8.3.min.js'></script>
+	<script src='jquery.elevatezoom.js'></script>
+
+</head>
+<body>
+<div id="wrapper">
+	<div id="header-wrapper">
+		<div id="header" class="container">
+			<div id="logo">
+				<h1>Archivio digitale cadorino</h1>
+				<!--<p></p>  -->
+			</div>
+			<div id="menu">
+			
+               		<ul>
+    
+
+        <li><a href="/index.html" accesskey="2" title=""><img src="/common_files/ciasa.png" width="30" height="30" alt="Ciasa"></a></li>
+
+        <li class="active"><a href="/" accesskey="1" title="">Lorenzago</a></li>
+	<li><a href="/indice.html" accesskey="3" title="">Indice dei documenti</a></li> 
+<!--	<li><a href="immagini.html" accesskey="4" title="">Immagini</a></li>   -->
+<li><a href="/contattaci/contattaci.html">Contattaci</a></li>
+
+
+			<!--	<li><a href="#" accesskey="5" title="">Contact Us</a></li>-->
+				
+                              </ul>
+   
+			</div>
+		</div>
+	</div>
+	<div id="page" class="container">
+
+<p id="p3b">Lorenzago inizi del '900</p>
+
+<p id="p4">Sposta il mouse sull'immagine per eseguire lo zoom</p>
+
+
+<center><img id="zoom_01" src='images/small/lorenzago-sm.jpg' data-zoom-image="images/large/lorenzago-big.jpg"/></center>
+
+<br />
+
+<script>
+    $('#zoom_01').elevateZoom({
+    zoomType: "inner",
+cursor: "crosshair",
+zoomWindowFadeIn: 500,
+zoomWindowFadeOut: 750
+   }); 
+</script>
+
+ <p id="p4"></p>
+
+
+  
+<!-- 
+<div id="titolonota">Note</div>
+<HR WIDTH="60%">
+
+<p id="nota">1.  nota </p> -->
+
+</div>
+</div>
+
+<div id="footer">
+	<p>Archivio digitale cadorino<!--Copyright--> &copy; <em>All rights Reserved</em></p>
+</div>
+</body>
+</html>

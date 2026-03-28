@@ -1,0 +1,431 @@
+/* ArchivioDigitaleCadorino  */
+
+body {
+	margin: 0;
+	padding: 0;
+	background: #FFFFFF;
+	font-family: Georgia, "Arial", Serif, sans-serif;
+	font-size: 25px;
+	color: #000;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	  margin: 0;
+	  padding: 0;
+	
+	font-family: Georgia, "Arial", Serif, sans-serif;
+	font-weight: normal;
+	color: #000;
+}
+
+h1 { font-size: 38px; 
+     font-weight: normal; 
+     color: #980000; 
+     font-style: italic; 
+   }
+
+
+
+h2 { font-family: 'Merienda', cursive;
+     font-size: 55px; 
+     font-weight: normal; 
+     text-align: center;
+     color: #a2b5cd; 
+     font-style: italic; 
+     
+   }
+
+
+
+h3 { font-family: 'Stoke', serif;
+     font-size: 24px; 
+     font-weight: normal; 
+     color: #000050;
+     font-style: italic; 
+     text-align:center;
+  } 
+
+
+#h1_link h1 a{ color: #008000; text-decoration:none; }
+
+	
+
+
+
+h4 { font-family: 'Stoke', serif;
+     font-size: 30px; 
+     font-weight: normal; 
+     color: #27408B;
+     font-style: italic; 
+     text-align:center;
+   }
+
+	h4 a { color: #222; }
+
+h5 { font-family: 'Stoke', serif;
+     font-weight: 400;
+     font-size: 48px;
+     color: #8B0000;
+     text-align: center;
+
+ }
+
+
+h6 { font-size: 17px;
+      margin: 0 0 45px; 
+
+   }
+
+
+p  {
+	margin: 0 0 0.2em 0;
+	text-align: justify;	
+        font-size: 25px;
+        line-height:35px;
+
+}
+
+
+
+ul, ol {
+	margin: 0 0 2em 0;
+	text-align: justify;
+	line-height: 26px;
+}
+
+a:link {
+	color: #3B0700;
+}
+
+
+
+
+
+
+
+a:hover, a:active {
+	text-decoration: none;
+	color: #3B0700;
+}
+
+a:visited {
+	color: #3B0700;
+}
+
+
+/* Form */
+
+form {
+	margin: 0;
+	padding: 0;
+}
+
+fieldset {
+	margin: 0;
+	padding: 0;
+	border: none;
+}
+
+legend {
+	display: none;
+}
+
+}
+
+/* Header */
+
+#header {
+        
+
+           width: 1000px; 	
+        /* width: 939px;  */
+ 	margin: 0 auto;
+       
+}
+
+/* Menu */
+
+#menu-wrapper {
+	overflow: hidden;
+	height: 53px;
+	background: url(images/img02.jpg) repeat;
+}
+
+#menu {
+	overflow: hidden;
+	height: 52px;
+}
+
+#menu ul {
+	margin: 0;
+	padding: 0px 0px 0px 0px;
+	list-style: none;
+	line-height: normal;
+	text-align: center;
+}
+
+#menu li {
+	display: inline-block;
+}
+
+#menu a {
+	display: block;
+	padding: 0px 30px;
+	background: url(images/img10.png) no-repeat right 50%;
+	line-height: 52px;
+	text-decoration: none;
+	text-transform: lowercase;
+	text-align: center;
+	text-transform: uppercase;
+	font-size: 16px;
+	font-weight: 300;
+	color: #4C4C4C;
+	border: none;
+}
+
+#menu a:hover, #menu .current_page_item a {
+	text-decoration: none;
+	color: #4C4C4C;
+}
+
+#menu .current_page_item a {
+}
+/* Page */
+
+#page {
+	width: 939px;
+	margin: 0 auto;
+}
+
+/* Content */
+
+#content {
+	float: left;
+	width: 939px;
+	padding: 0px 0px 0 0;
+}
+
+/* Timbro del Cadore */
+
+#cdr { float: right; margin: 10px 10px 0 0; }
+	#cdr li { display: inline; list-style: none; }
+	#cdr li a { float: left; margin: 0 0 0 20px; color: #888; }
+		#cdr li a:hover { color: #555; }
+
+
+img.alignright {
+	float: right;
+	margin: 5px 0 5px 15px;}
+
+img.alignleft {
+	float: left;
+	margin: 5px 15px 2px 0;}
+
+
+
+/* Post */
+
+.post {
+}
+
+.post .title {
+}
+
+.post h1 {
+}
+
+.post h2 {
+}
+
+.post .entry {
+	padding-top: 0px;
+}
+
+.post .meta {
+	padding: 7px 0 40px 0;
+	border-top: 1px dotted #D1D1D1;
+}
+
+.post .meta p {
+	margin: 0;
+	line-height: normal;
+	color: #000000;
+}
+
+.post .meta .byline {
+	float: left;
+}
+
+.post .meta .links {
+	float: right;
+}
+
+.post .meta .more {
+	padding-right: 20px;
+}
+
+.post .meta .comments {
+}
+
+.post .meta b {
+	display: none;
+}
+
+/* Sidebar */
+
+#sidebar {
+	float: left;
+	width: 215px;
+	padding: 80px 0 0 0px;
+        
+
+}
+
+#sidebar ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+#sidebar li {
+	padding-bottom: 20px;
+}
+
+#sidebar li ul {
+}
+
+#sidebar li li {
+	margin: 0;
+	padding: 2px 0 2px 0;
+}
+
+#sidebar h2 {
+	height: 32px;
+}
+
+/* Timbro cadore */
+
+img.floatRight { 
+    float: right; 
+    margin: 4px; 
+    width:200px; 
+    height:200px;
+    border: none;
+}
+
+
+/* LogoAntelao */
+
+img.floatLeft { 
+    float: left; 
+    margin: 4px; 
+    width:300px; 
+    height:157px;
+    border: none;
+}
+
+
+/* LOGO  */
+
+#logo2 {
+	float: left;
+	width: 400px;
+}
+
+#logo h1, #logo p {
+        font-size: 15px;
+        margin-top: 20px;
+	margin-left: 20px;
+	line-height: normal;
+	text-shadow: 1px 1px 1px #FFFFFF;
+
+}
+
+#logo p2 {
+        font-size: 10px;
+        margin-top: 10px;
+	margin-left: 20px;
+	line-height: normal;
+	text-shadow: 1px 1px 1px #FFFFFF;
+
+}
+
+#logo h1 a {
+	display: block;
+	padding: 45px 0px 0px 0px;
+	letter-spacing: -2px;
+	font-weight: 400;
+	font-size: 40px;
+	color: #0C0C0C;
+}
+
+#logo p {
+	margin-top: -5px;
+	padding: 0px;
+	text-transform: uppercase;
+	font-size: 12px;
+	color: #7C7C7C;
+}
+
+#logo a {
+	text-decoration: none;
+	color: #7C7C7C;
+
+}
+
+
+#s {
+	width: 135px;
+        margin: 0px 0px 0px 5px;
+	padding: 0;
+	
+	border: 1px solid #3A0700;
+}
+
+#x {
+        margin: 0px 0px 0px 5px;
+	padding: 0;
+	
+	background: #000000;
+	text-transform: lowercase;
+	font-size: 11px;
+	color: #000000;
+}
+
+/* Boxes */
+
+.box1 {
+	padding: 20px;
+}
+
+.box2 {
+	color: #BABABA;
+}
+
+.box2 h2 {
+	margin-bottom: 15px;
+	font-size: 16px;
+	color: #FFFFFF;
+}
+
+.box2 ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.box2 a:link, .box2 a:hover, .box2 a:active, .box2 a:visited  {
+	color: #EDEDED;
+}
+
+
+
+
+#chiusura { 
+         clear: both; 
+         padding: 10px 450px; 
+         font-size: 5px; 
+         color: #000; 
+           }
+
+

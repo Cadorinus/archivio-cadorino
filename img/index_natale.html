@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html >
+<!--
+
+Titlo      : Arichivo Digitale Cadorino
+
+-->
+
+<html xmlns="http://www.archiviodigitalecadorino.org">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <title>Archivio digitale cadorino</title>
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <link href="default.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+
+
+<script type="text/javascript">
+
+/******************************************
+* Snow Effect Script- By Altan d.o.o. (http://www.altan.hr/snow/index.html)
+* Visit Dynamic Drive DHTML code library (http://www.dynamicdrive.com/) for full source code
+* Last updated Nov 9th, 05' by DD. This notice must stay intact for use
+******************************************/
+  
+  //Configure below to change URL path to the snow image
+  var snowsrc="/natale/snow3.gif"
+  // Configure below to change number of snow to render
+  var no = 10;
+  // Configure whether snow should disappear after x seconds (0=never):
+  var hidesnowtime = 0;
+  // Configure how much snow should drop down before fading ("windowheight" or "pageheight")
+  var snowdistance = "pageheight";
+
+///////////Stop Config//////////////////////////////////
+
+  var ie4up = (document.all) ? 1 : 0;
+  var ns6up = (document.getElementById&&!document.all) ? 1 : 0;
+
+	function iecompattest(){
+	return (document.compatMode && document.compatMode!="BackCompat")? document.documentElement : document.body
+	}
+
+  var dx, xp, yp;    // coordinate and position variables
+  var am, stx, sty;  // amplitude and step variables
+  var i, doc_width = 800, doc_height = 600; 
+  
+  if (ns6up) {
+    doc_width = self.innerWidth;
+    doc_height = self.innerHeight;
+  } else if (ie4up) {
+    doc_width = iecompattest().clientWidth;
+    doc_height = iecompattest().clientHeight;
+  }
+
+  dx = new Array();
+  xp = new Array();
+  yp = new Array();
+  am = new Array();
+  stx = new Array();
+  sty = new Array();
+  snowsrc=(snowsrc.indexOf("dynamicdrive.com")!=-1)? "snow.gif" : snowsrc
+  for (i = 0; i < no; ++ i) {  
+    dx[i] = 0;                        // set coordinate variables
+    xp[i] = Math.random()*(doc_width-50);  // set position variables
+    yp[i] = Math.random()*doc_height;
+    am[i] = Math.random()*20;         // set amplitude variables
+    stx[i] = 0.02 + Math.random()/10; // set step variables
+    sty[i] = 0.7 + Math.random();     // set step variables
+		if (ie4up||ns6up) {
+      if (i == 0) {
+        document.write("<div id=\"dot"+ i +"\" style=\"POSITION: absolute; Z-INDEX: "+ i +"; VISIBILITY: visible; TOP: 15px; LEFT: 15px;\"><a href=\"http://dynamicdrive.com\"><img src='"+snowsrc+"' border=\"0\"><\/a><\/div>");
+      } else {
+        document.write("<div id=\"dot"+ i +"\" style=\"POSITION: absolute; Z-INDEX: "+ i +"; VISIBILITY: visible; TOP: 15px; LEFT: 15px;\"><img src='"+snowsrc+"' border=\"0\"><\/div>");
+      }
+    }
+  }
+
+  function snowIE_NS6() {  // IE and NS6 main animation function
+    doc_width = ns6up?window.innerWidth-10 : iecompattest().clientWidth-10;
+		doc_height=(window.innerHeight && snowdistance=="windowheight")? window.innerHeight : (ie4up && snowdistance=="windowheight")?  iecompattest().clientHeight : (ie4up && !window.opera && snowdistance=="pageheight")? iecompattest().scrollHeight : iecompattest().offsetHeight;
+    for (i = 0; i < no; ++ i) {  // iterate for every dot
+      yp[i] += sty[i];
+      if (yp[i] > doc_height-50) {
+        xp[i] = Math.random()*(doc_width-am[i]-30);
+        yp[i] = 0;
+        stx[i] = 0.02 + Math.random()/10;
+        sty[i] = 0.7 + Math.random();
+      }
+      dx[i] += stx[i];
+      document.getElementById("dot"+i).style.top=yp[i]+"px";
+      document.getElementById("dot"+i).style.left=xp[i] + am[i]*Math.sin(dx[i])+"px";  
+    }
+    snowtimer=setTimeout("snowIE_NS6()", 10);
+  }
+
+	function hidesnow(){
+		if (window.snowtimer) clearTimeout(snowtimer)
+		for (i=0; i<no; i++) document.getElementById("dot"+i).style.visibility="hidden"
+	}
+		
+
+if (ie4up||ns6up){
+    snowIE_NS6();
+		if (hidesnowtime>0)
+		setTimeout("hidesnow()", hidesnowtime*1000)
+		}
+
+</script>
+
+
+
+
+<div id="wrapper"><!-- start header -->
+<div id="header">
+<div id="menu">
+<ul>
+<li class="http://www.archiviodigitalecadorino.org/"><a href="#">Homepage</a></li>
+<li><a href="indice.html">Indice dei documenti</a></li>
+<li><a href="asc0001/links.html">Links</a></li>
+<!--
+<li><a href="Docs01/lor_cognomi.html" mce_href="Docs01/lor_cognomi.html">Indice dei documenti</a></li>
+-->
+<li class="last"><a href="mailto:archiviodigitalecadorino@live.com">Contact</a></li>
+</ul>
+<!-- <p class="adc-static-note">Modulo non disponibile (versione statica).</p> --></div>
+</div>
+<!-- end header -->
+<div id="logo">
+<h1>Archivio digitale cadorino</h1>
+<h3>
+<p style="margin: 130px 0 0 630px">Vigo di Cadore, 1666</p>
+</h3>
+</div>
+<!-- start page -->
+<div id="page"><!-- start content -->
+<div id="content">
+<div class="post">
+
+<div class="entry">
+<div style="padding-top:1.5em;"></div>
+<p>L'archivio digitale cadorino nasce nella continuit&agrave;, in chiave contemporanea, dell'iniziativa del Prof. Antonio Ronzon e di Don Pietro Da Ronco, con il fine di far conoscere il Cadore e di mantenere vive le sue memorie.</p>
+<p>Allo stesso modo, saremmo grati a tutti i visitatori del nostro Archivio se potessero cooperare all'incremento di questo progetto inviandoci qualunque documento <em>a contenuto libero</em> (articoli, tesi, opuscoli, lettere, manoscritti, cartoline, fotografie, alberi genealogici ecc.).</p>
+<p>I documenti cos&igrave; condivisi, potrebbero essere salvati dalla dispersione e messi a disposizione di coloro che desiderassero approfondire alcuni aspetti della Storia e della Cultura cadorina.</p>
+
+
+<img src="images/timbro-c.jpg" height="180" vspace="2" hspace="350" border="0" width="180">
+
+
+</div>
+</div>
+</div>
+<!-- end content --> <!-- start sidebar -->
+
+<!-- <div id="sidebar"> -->
+
+<ul>
+
+
+<p style="margin-top: 0px">&nbsp;</p>
+
+
+
+<p class="adc-static-note" style="margin:0.5em 0;padding:0.5em;background:#f5f5f5;border:1px solid #ccc;">Ricerca sul server non disponibile in questa versione statica del sito.</p>
+
+
+</ul>
+
+<div style="padding-top:3em;"></div>
+
+<div class="center" align="center">
+
+<!-- <img src="images/timbro-c.jpg" class="floatLeft">  -->
+
+
+
+</div>
+
+</div>
+
+<!-- end sidebar -->
+<div style="clear: both;">&nbsp;</div>
+</div>
+<!-- end page --> <!-- start footer -->
+<div id="footer">
+<div id="footer-wrap">
+<p id="legal">(c) 2012 Archivio digitale cadorino <a> </a></p>
+</div>
+<a> <!-- end footer --> </a></div>
+</div>
+</body>
+</html>
